@@ -1,0 +1,121 @@
+﻿define({ entries : {
+    "alaeifar2024current": {
+        "author": "Alaeifar, Poopak and Pal, Shantanu and Jadidi, Zahra and Hussain, Mukhtar and Foo, Ernest",
+        "doi": "10.1016/j.jisa.2024.103786",
+        "journal": "Journal of Information Security and Applications",
+        "keywords": "group:cti sharing and standards, type:recent survey",
+        "pages": "103786",
+        "title": "Current Approaches and Future Directions for Cyber Threat Intelligence Sharing: A Survey",
+        "type": "article",
+        "url": "https://doi.org/10.1016/j.jisa.2024.103786",
+        "volume": "83",
+        "year": "2024"
+    },
+    "griffioen2020quality": {
+        "author": "Griffioen, Harm and Booij, Tim M. and Doerr, Christian",
+        "booktitle": "Applied Cryptography and Network Security",
+        "doi": "10.1007/978-3-030-57878-7_14",
+        "keywords": "group:cti quality and actionability, type:feed evaluation",
+        "pages": "277--296",
+        "publisher": "Springer",
+        "title": "Quality Evaluation of Cyber Threat Intelligence Feeds",
+        "type": "inproceedings",
+        "url": "https://doi.org/10.1007/978-3-030-57878-7_14",
+        "year": "2020"
+    },
+    "lim2017malwaretextdb": {
+        "author": "Lim, Swee Kiat and Muis, Aldrian Obaja and Lu, Wei and Ong, Chen Hui",
+        "booktitle": "Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics",
+        "doi": "10.18653/v1/P17-1143",
+        "keywords": "group:malware and maec representation, type:malware annotation",
+        "pages": "1557--1567",
+        "publisher": "Association for Computational Linguistics",
+        "title": "MalwareTextDB: A Database for Annotated Malware Articles",
+        "type": "inproceedings",
+        "url": "https://doi.org/10.18653/v1/P17-1143",
+        "year": "2017"
+    },
+    "marchiori2023stixnet": {
+        "author": "Marchiori, Francesco and Conti, Mauro and Verde, Nino Vincenzo",
+        "booktitle": "Proceedings of the 18th International Conference on Availability, Reliability and Security",
+        "doi": "10.1145/3600160.3600182",
+        "keywords": "group:automated cti extraction, type:stix extraction",
+        "publisher": "Association for Computing Machinery",
+        "series": "ARES '23",
+        "title": "STIXnet: A Novel and Modular Solution for Extracting All STIX Objects in CTI Reports",
+        "type": "inproceedings",
+        "url": "https://doi.org/10.1145/3600160.3600182",
+        "year": "2023"
+    },
+    "rani2023ttphunter": {
+        "author": "Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar",
+        "booktitle": "Proceedings of the 2023 Australasian Computer Science Week",
+        "doi": "10.1145/3579375.3579391",
+        "keywords": "group:automated cti extraction, type:ttp extraction",
+        "pages": "126--134",
+        "publisher": "Association for Computing Machinery",
+        "title": "TTPHunter: Automated Extraction of Actionable Intelligence as TTPs from Narrative Threat Reports",
+        "type": "inproceedings",
+        "url": "https://doi.org/10.1145/3579375.3579391",
+        "year": "2023"
+    },
+    "rani2024ttpxhunter": {
+        "author": "Rani, Nanda and Saha, Bikash and Maurya, Vikas and Shukla, Sandeep Kumar",
+        "doi": "10.1145/3696427",
+        "journal": "Digital Threats: Research and Practice",
+        "keywords": "group:automated cti extraction, type:ttp extraction",
+        "title": "TTPXHunter: Actionable Threat Intelligence Extraction as TTPs from Finished Cyber Threat Reports",
+        "type": "article",
+        "url": "https://doi.org/10.1145/3696427",
+        "year": "2024"
+    },
+    "schlette2021quality": {
+        "author": "Schlette, Daniel and B{\\\"o}hm, Fabian and Caselli, Marco and Pernul, G{\\\"u}nther",
+        "doi": "10.1007/s10207-020-00490-y",
+        "journal": "International Journal of Information Security",
+        "keywords": "group:cti quality and actionability, type:quality assessment",
+        "number": "1",
+        "pages": "21--38",
+        "title": "Measuring and Visualizing Cyber Threat Intelligence Quality",
+        "type": "article",
+        "url": "https://doi.org/10.1007/s10207-020-00490-y",
+        "volume": "20",
+        "year": "2021"
+    },
+    "wagner2019cti": {
+        "author": "Wagner, Thomas D. and Mahbub, Khaled and Palomar, Esther and Abdallah, Ali E.",
+        "doi": "10.1016/j.cose.2019.101589",
+        "journal": "Computers \\& Security",
+        "keywords": "group:cti sharing and standards, type:survey",
+        "pages": "101589",
+        "title": "Cyber Threat Intelligence Sharing: Survey and Research Directions",
+        "type": "article",
+        "url": "https://doi.org/10.1016/j.cose.2019.101589",
+        "volume": "87",
+        "year": "2019"
+    },
+    "zibak2019benefits": {
+        "author": "Zibak, Adam and Simpson, Andrew",
+        "booktitle": "Proceedings of the 14th International Conference on Availability, Reliability and Security",
+        "doi": "10.1145/3339252.3340528",
+        "keywords": "group:cti sharing and standards, type:empirical study",
+        "publisher": "Association for Computing Machinery",
+        "series": "ARES '19",
+        "title": "Cyber Threat Information Sharing: Perceived Benefits and Barriers",
+        "type": "inproceedings",
+        "url": "https://doi.org/10.1145/3339252.3340528",
+        "year": "2019"
+    },
+    "zibak2022qualitydimensions": {
+        "author": "Zibak, Adam and Sauerwein, Clemens and Simpson, Andrew C.",
+        "doi": "10.1145/3484202",
+        "journal": "Digital Threats: Research and Practice",
+        "keywords": "group:cti quality and actionability, type:quality dimensions",
+        "number": "4",
+        "title": "Threat Intelligence Quality Dimensions for Research and Practice",
+        "type": "article",
+        "url": "https://doi.org/10.1145/3484202",
+        "volume": "3",
+        "year": "2022"
+    }
+}});
